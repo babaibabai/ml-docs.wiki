@@ -1,4 +1,5 @@
 **Project structure based on [NX schematics (Nrwl)](https://nx.dev/angular/getting-started/what-is-nx)**
+
 **Highly recommended use this structure fro all new Projects**
 
 # Project structure
